@@ -3,4 +3,5 @@ markdownify==1.2.4
 openai==3.71.0
 pytest==9.2.0
 python-dotenv==1.2.4
+tiktoken==0.14.0
 requests==2.34.2
