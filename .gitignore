@@ -1,0 +1,27 @@
+# Private project notes / test brief
+CLAUDE.md
+OptiSigns_-_Fullstack_Intern_Take-Home_Test.pdf
+
+# Secrets
+.env
+.env.*
+!.env.sample
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Generated at runtime
+articles/
+state.json
+*.log
+
+# Local tooling / OS
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
