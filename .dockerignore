@@ -1,0 +1,6 @@
+# Allow only what the image needs, so .env can never be copied in.
+*
+!requirements.txt
+!main.py
+!src
+**/__pycache__
