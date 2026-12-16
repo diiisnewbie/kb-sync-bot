@@ -2,7 +2,7 @@
 
 Scrapes a Zendesk help center (399 articles), converts it to clean Markdown and keeps an OpenAI vector store in sync. A support bot answers from that store and cites its sources. A daily job uploads only what changed.
 
-**Daily job logs:** [GitHub Actions runs](https://github.com/diiisnewbie/kb-sync-bot/actions/workflows/daily.yml) (sign in to GitHub; open a run → *sync* → *Scrape and upload the delta*) · **Sample output:** [`samples/`](samples)
+**Daily job logs:** [GitHub Actions runs](https://github.com/diiisnewbie/kb-sync-bot/actions/workflows/daily.yml) (sign in to GitHub; open a run → *sync* → *Scrape and upload the delta*) · **First full upload:** [394 files, ~1,561 chunks](docs/first-run.txt) · **Sample output:** [`samples/`](samples)
 
 ## Setup
 
